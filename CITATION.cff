@@ -1,14 +1,23 @@
 cff-version: 1.2.0
-message: "If you use this code or data, please cite the archived software release."
-title: "Code and data for quantum equilibrium design in symmetric two-player games"
+message: "Please cite the archived release corresponding to the version used."
+type: software
+title: 'Code and data supporting "Quantum extensions for equilibrium design in symmetric two-player games"'
+version: "1.1.0"
 authors:
   - family-names: "Szopa"
     given-names: "Marek"
+    orcid: "https://orcid.org/0000-0001-7897-7004"
   - family-names: "Smoliński"
     given-names: "Remigiusz"
+    orcid: "https://orcid.org/0000-0003-1739-8687"
   - family-names: "Frąckiewicz"
     given-names: "Piotr"
+    orcid: "https://orcid.org/0000-0003-0034-9803"
   - family-names: "Rycerz"
     given-names: "Katarzyna"
+    orcid: "https://orcid.org/0000-0002-8032-7251"
+repository-code: "https://github.com/MarekSzopa/quantum-equilibrium-design"
 url: "https://github.com/MarekSzopa/quantum-equilibrium-design"
-license: "MIT"
+license:
+  - MIT
+  - CC-BY-4.0
