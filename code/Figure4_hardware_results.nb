@@ -1,1 +1,21 @@
-
+Notebook[{Cell["Figure 4. IBM Quantum payoff estimates", "Title"], 
+  Cell["Evaluate all cells with the original directory layout. The five files \
+in data/raw supply 100 runs per configuration. No IBM account is required.", 
+   "Text"], Cell["Run-level payoffs", "Section"], 
+  Cell[BoxData[RowBox[{RowBox[{"Get", "[", RowBox[{"FileNameJoin", "[", 
+          RowBox[{"{", RowBox[{RowBox[{"NotebookDirectory", "[", "]"}], ",", 
+              "\"PayoffFigures.wl\""}], "}"}], "]"}], "]"}], ";"}]], 
+   "Input"], Cell["Panels a and b use the same outcomes with different payoff \
+matrices. Panel c averages four distributions of 256 shots at each file \
+index. Counts are read by bit string in row\[Dash]column order (q1, q0).", 
+   "Text"], 
+  Cell[BoxData[RowBox[{RowBox[{"points4", "=", 
+        RowBox[{"PayoffFigures`PayoffPoints", "[", "]"}]}], ";", 
+      RowBox[{"N", "[", RowBox[{RowBox[{"Mean", "/@", "points4"}], ",", 
+          "7"}], "]"}]}]], "Input"], 
+  Cell["Payoff regions and magnified observations", "Section"], 
+  Cell["The red rings mark the theoretical equilibrium payoffs. The turquoise \
+points show the 100 estimates per panel. Magnification factors are 5, 5 and \
+9.", "Text"], Cell[BoxData[RowBox[{"fig4", "=", 
+      RowBox[{"PayoffFigures`Figure4", "[", "]"}]}]], "Input"]}, 
+ WindowSize -> {1260, 840}, StyleDefinitions -> "Default.nb"]
