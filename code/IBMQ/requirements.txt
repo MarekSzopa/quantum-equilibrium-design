@@ -1,0 +1,4 @@
+# Local circuit notebook. The CSV analysis uses only the Python standard library.
+qiskit==2.3.0
+numpy>=1.26
+jupyterlab>=4,<5

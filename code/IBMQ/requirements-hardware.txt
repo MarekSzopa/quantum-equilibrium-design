@@ -1,0 +1,8 @@
+# Optional IBM Runtime and dependencies of the historical EWL examples.
+-r requirements.txt
+qiskit-ibm-runtime==0.45.0
+qiskit-aer
+sympy
+matplotlib
+pylatexenc
+ipympl
